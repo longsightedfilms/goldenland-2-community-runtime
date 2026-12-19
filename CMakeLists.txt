@@ -6,6 +6,12 @@ project(goldenland2_runtime
     LANGUAGES C
 )
 
+configure_file(
+    "${CMAKE_CURRENT_SOURCE_DIR}/src/version.h.in"
+    "${CMAKE_CURRENT_BINARY_DIR}/generated/version.h"
+    @ONLY
+)
+
 # GoldenLand 2 is a 32-bit process. A DLL loaded into it must also be x86.
 if(NOT CMAKE_SIZEOF_VOID_P EQUAL 4)
     message(FATAL_ERROR
@@ -27,6 +33,7 @@ target_include_directories(gl2runtime
         "${CMAKE_CURRENT_SOURCE_DIR}/include"
     PRIVATE
         "${CMAKE_CURRENT_SOURCE_DIR}/src"
+        "${CMAKE_CURRENT_BINARY_DIR}/generated"
 )
 
 target_compile_features(gl2runtime PRIVATE c_std_11)
