@@ -5,3 +5,6 @@ version_scheme = "semver2"
 version = "0.1.0"
 update_changelog_on_bump = true
 major_version_zero = true
+version_files = [
+    "CMakeLists.txt:VERSION\\s+"
+]
