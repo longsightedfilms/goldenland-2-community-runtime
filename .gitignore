@@ -1,0 +1,23 @@
+# CMake build output
+/build/
+/build-*/
+/cmake-build-*/
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+
+# Generated binaries
+*.dll
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+
+# Runtime output
+goldenland2-runtime.log

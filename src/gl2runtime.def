@@ -1,0 +1,4 @@
+LIBRARY gl2runtime
+
+EXPORTS
+    GL2Runtime_Initialize=_GL2Runtime_Initialize@0
