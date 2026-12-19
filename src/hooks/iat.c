@@ -3,6 +3,7 @@
 #include <string.h>
 
 #include "gl2runtime_internal.h"
+#include "version.h"
 
 typedef int (WINAPI *DrawTextA_fn)(
     HDC hdc,
@@ -25,7 +26,9 @@ static int WINAPI hook_draw_text_a(
 )
 {
     static const char replacement[] =
-        "Goldenland 2 1.3, Community Patch 0.1.0. Copyright 2026 Burut CT, Goldenland Community Patch Team";
+        "Goldenland 2 1.3, Community Patch "
+        GL2RUNTIME_VERSION
+        ". Copyright 2026 Burut CT, Goldenland Community Patch Team";
 
     if (text != NULL &&
         count < 0 &&
