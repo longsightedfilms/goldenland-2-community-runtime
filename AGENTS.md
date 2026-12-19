@@ -323,3 +323,7 @@ When requirements are unclear, ask before making assumptions.
 Prefer a small, working and understandable implementation over a large speculative solution.
 
 The primary goal is a reliable community Runtime for the original GoldenLand 2.
+
+## 15. Commit conventions
+
+This project is using Commitizen with cz_conventional_commits rulesets
